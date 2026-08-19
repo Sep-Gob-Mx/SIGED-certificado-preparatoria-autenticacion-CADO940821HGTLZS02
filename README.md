@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CADO940821HGTLZS02
+CADO940821HGTLZS02
